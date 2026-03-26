@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto";
+  font-size: 18px;
+}
+
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #e5e7eb;
+}
+img {
+  max-width: 100%;
+}
+
+.contenido {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+}
+.header__background {
+  background: #1f2937;
+  padding: 20px 0;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo {
+  color: #f9faf8;
+  font-size: 24px;
+}
+
+nav ul {
+  display: flex;
+  gap: 50px;
+}
+
+.header__container {
+  display: flex;
+  margin: 100px 0;
+  gap: 50px;
+}
+
+.header__text,
+.header__img {
+  flex: 1;
+}
+
+.header__text h2 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+.header__text p {
+  color: #e5e7eb;
+}
+.button {
+  border: none;
+  font-size: 18px;
+  color: #e5e7eb;
+  background: #3882f6;
+  border-radius: 5px;
+  padding: 5px 30px;
+  font-weight: 600;
+  font-family: Roboto;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0, 3s;
+}
+.header__text button:hover {
+  background: #1c64d9; /* Un azul un poco más oscuro al pasar el mouse */
+}
+
+.header__img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #6d747d;
+  color: #f9faf8;
+  height: 250px;
+}
+
+/* seccion de informacion */
+
+.info {
+  margin: 50px 0;
+}
+.info__title {
+  text-align: center;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+}
+.info__cards {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+.info__card {
+  width: 200px;
+  text-align: center;
+  margin-top: 50px;
+}
+.info__card__box {
+  width: 200px;
+  height: 200px;
+  border: 4px solid #3882f6;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* section cita */
+
+.cita {
+  background: #e5e7eb;
+  margin: 90px 0;
+  padding: 100px;
+}
+
+.cita__text {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  text-align: justify;
+}
+
+.cita__autor {
+  font-size: 25px;
+  font-weight: 700;
+  text-align: end;
+}
+
+/*  */
+
+.call__to__action {
+  margin: 60px;
+}
+
+.call__to__action__container {
+  background: #3b82f6;
+  border-radius: 10px;
+  padding: 50px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.call__to__action__container h3{
+  color: #f9faf8;
+  font-weight: 700;
+}
+.call__to__action__container p{
+  color: #e5e7eb;
+}
+.button-end {
+  border: 2px solid #f9faf8;
+}
+
+.footer {
+  background: #1f2937;
+  padding: 30px;
+}
+
+.footer p {
+  text-align: center;
+  color: #f9faf8;
+}
